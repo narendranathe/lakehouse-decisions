@@ -1,0 +1,5 @@
+__pycache__/
+*.sqlite*
+*.delta/
+.venv/
+.pytest_cache/

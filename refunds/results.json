@@ -1,0 +1,88 @@
+{
+  "synthetic": true,
+  "events_by_order": {
+    "A17": [
+      "shipped",
+      "return_requested",
+      "received",
+      "inspection_passed"
+    ],
+    "B42": [
+      "shipped",
+      "return_requested",
+      "inspection_passed",
+      "received"
+    ]
+  },
+  "paid_cents_each": 8400,
+  "initial_state": {
+    "A17": "ready",
+    "B42": "hold"
+  },
+  "initial_cohort": {
+    "orders": 2,
+    "events": 8,
+    "needs_inspection": 1,
+    "refunded": 0,
+    "refunded_cents": 0,
+    "version": 0
+  },
+  "first_attempts": [
+    {
+      "order_id": "A17",
+      "outcome": "refund_issued",
+      "reason": "The returned item passed inspection after receipt.",
+      "paid_cents": 8400,
+      "based_on_seq": 4,
+      "latest_tick": 4,
+      "issued_cents": 8400
+    },
+    {
+      "order_id": "B42",
+      "outcome": "hold",
+      "reason": "A passing inspection is required after receipt.",
+      "paid_cents": 8400,
+      "based_on_seq": 8,
+      "latest_tick": 4,
+      "issued_cents": 0
+    }
+  ],
+  "A17_retry_cents": 0,
+  "after_retry": {
+    "orders": 2,
+    "events": 9,
+    "needs_inspection": 1,
+    "refunded": 1,
+    "refunded_cents": 8400,
+    "version": 1
+  },
+  "B42_after_new_inspection": {
+    "order_id": "B42",
+    "outcome": "refund_issued",
+    "reason": "The returned item passed inspection after receipt.",
+    "paid_cents": 8400,
+    "based_on_seq": 10,
+    "latest_tick": 7,
+    "issued_cents": 8400
+  },
+  "reviewer_cohort": {
+    "orders": 2,
+    "events": 11,
+    "needs_inspection": 0,
+    "refunded": 2,
+    "refunded_cents": 16800,
+    "version": 2
+  },
+  "delta_rows_appended": [
+    8,
+    1,
+    2,
+    0
+  ],
+  "assistant": {
+    "requests": 24,
+    "cold_scans": 2,
+    "cache_hits": 19,
+    "third_cold_scan": "Cold scan quota exhausted."
+  }
+}
