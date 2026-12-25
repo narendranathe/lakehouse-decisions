@@ -1,0 +1,123 @@
+{
+  "cloud_execution": false,
+  "fields": [
+    "version",
+    "orders",
+    "events",
+    "needs_inspection",
+    "refunded",
+    "refunded_cents"
+  ],
+  "duckdb_reference": [
+    [
+      0,
+      2,
+      8,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      9,
+      1,
+      1,
+      8400
+    ],
+    [
+      2,
+      2,
+      11,
+      0,
+      2,
+      16800
+    ]
+  ],
+  "observed": {
+    "snowpark_local_testing": [
+      [
+        0,
+        2,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        9,
+        1,
+        1,
+        8400
+      ],
+      [
+        2,
+        2,
+        11,
+        0,
+        2,
+        16800
+      ]
+    ],
+    "spark_local_databricks_sql": [
+      [
+        0,
+        2,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        9,
+        1,
+        1,
+        8400
+      ],
+      [
+        2,
+        2,
+        11,
+        0,
+        2,
+        16800
+      ]
+    ],
+    "spark_local_translated_snowflake_sql": [
+      [
+        0,
+        2,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        9,
+        1,
+        1,
+        8400
+      ],
+      [
+        2,
+        2,
+        11,
+        0,
+        2,
+        16800
+      ]
+    ]
+  },
+  "all_match": true,
+  "versions": {
+    "snowflake-snowpark-python": "1.60.0",
+    "pyspark": "4.0.1",
+    "sqlglot": "30.41.0"
+  }
+}

@@ -1,0 +1,4 @@
+snowflake-snowpark-python[localtest]==1.60.0
+pyspark==4.0.1
+sqlglot==30.41.0
+pandas==3.1.2
