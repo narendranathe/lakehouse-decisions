@@ -1,0 +1,74 @@
+{
+  "environment": {
+    "architecture": "x86_64",
+    "os": "Linux",
+    "packages": {
+      "deltalake": "1.7.0",
+      "duckdb": "1.5.4",
+      "pyarrow": "25.0.1",
+      "pyiceberg": "0.12.0"
+    },
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "passed": {
+    "refunds": 13,
+    "renewals": 10,
+    "validation": 3
+  },
+  "scenarios": {
+    "concurrent_retries": {
+      "audit_rows": 16,
+      "connections": 16,
+      "delta_cents": 8400,
+      "issued_cents": 8400,
+      "outcomes": {
+        "already_refunded": 15,
+        "refund_issued": 1
+      },
+      "rows_exported_after_race_and_replay": [
+        1,
+        0
+      ]
+    },
+    "ordering": {
+      "eligible_sequence": [
+        "shipped",
+        "return_requested",
+        "received",
+        "inspection_passed"
+      ],
+      "outcomes": {
+        "hold": 23,
+        "refund_issued": 1
+      },
+      "tested": 24
+    },
+    "restart": {
+      "bills": 25,
+      "opening_cents": 100000,
+      "passes": [
+        {
+          "available_cents": 52500,
+          "outcomes": {
+            "accepted": 75,
+            "duplicate": 25,
+            "rejected": 25
+          },
+          "snapshots": 75
+        },
+        {
+          "available_cents": 52500,
+          "outcomes": {
+            "duplicate": 100,
+            "rejected": 25
+          },
+          "snapshots": 75
+        }
+      ],
+      "records_per_pass": 125
+    }
+  },
+  "synthetic": true,
+  "total_passed": 26
+}
