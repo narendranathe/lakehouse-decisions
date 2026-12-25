@@ -1,0 +1,17 @@
+name: Verify synthetic replays
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r renewals/requirements.txt -r refunds/requirements.txt
+      - run: python renewals/renewals.py --drill | diff -u renewals/result.json -
+      - run: python refunds/demo.py | diff -u refunds/results.json -
+      - run: python validation/test_scenarios.py
