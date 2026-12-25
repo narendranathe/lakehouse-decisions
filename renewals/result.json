@@ -1,0 +1,63 @@
+{
+  "history": [
+    {
+      "id": "plan-01",
+      "status": "accepted",
+      "balance_cents": 25000,
+      "reserved_cents": 1200,
+      "available_cents": 23800
+    },
+    {
+      "id": "mail-14",
+      "status": "accepted",
+      "balance_cents": 25000,
+      "reserved_cents": 1900,
+      "available_cents": 23100,
+      "evidence": {
+        "parser": "renewal-line/v1",
+        "span": [
+          61,
+          67
+        ],
+        "text": "$19.00"
+      }
+    },
+    {
+      "id": "bank-38",
+      "status": "accepted",
+      "balance_cents": 23100,
+      "reserved_cents": 0,
+      "available_cents": 23100
+    },
+    {
+      "id": "bank-38",
+      "status": "duplicate",
+      "balance_cents": 23100,
+      "reserved_cents": 0,
+      "available_cents": 23100
+    },
+    {
+      "id": "bank-38",
+      "status": "rejected",
+      "balance_cents": 23100,
+      "reserved_cents": 0,
+      "available_cents": 23100,
+      "reason": "same ID with conflicting data"
+    }
+  ],
+  "snapshots": 3,
+  "unique_events": 3,
+  "full_rebuild_matches": true,
+  "drill": {
+    "rolled_back": {
+      "balance_cents": 25000,
+      "reserved_cents": 1900,
+      "available_cents": 23100
+    },
+    "replayed": {
+      "balance_cents": 23100,
+      "reserved_cents": 0,
+      "available_cents": 23100
+    }
+  }
+}

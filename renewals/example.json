@@ -1,0 +1,10 @@
+{
+  "opening_cents": 25000,
+  "events": [
+    {"id": "plan-01", "kind": "plan", "date": "2026-12-01", "merchant": "Streambox", "due": "2026-12-28", "cents": 1200},
+    {"id": "mail-14", "kind": "notice", "date": "2026-12-22", "body": "Hi Sam,\nYour Streambox subscription renews on 2026-12-28 for $19.00.\nThanks for being a member."},
+    {"id": "bank-38", "kind": "charge", "date": "2026-12-28", "merchant": "Streambox", "due": "2026-12-28", "cents": 1900},
+    {"id": "bank-38", "kind": "charge", "date": "2026-12-28", "merchant": "Streambox", "due": "2026-12-28", "cents": 1900},
+    {"id": "bank-38", "kind": "charge", "date": "2026-12-28", "merchant": "Streambox", "due": "2026-12-28", "cents": 19000}
+  ]
+}
